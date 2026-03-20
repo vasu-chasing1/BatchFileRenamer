@@ -112,4 +112,4 @@ Built as portfolio project learning:
 
 ## License
 
-Free to use and modify
+This project is licensed under the MIT License - feel free to use it for personal or commercial projects.
